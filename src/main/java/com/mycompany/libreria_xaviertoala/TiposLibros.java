@@ -50,23 +50,7 @@ public class TiposLibros {
 
     @Override
     public String toString() {
-        return "TiposLibros{" + "titulo=" + titulo + ", tipoautor=" + tipoautor + ", genero=" + genero + ", precio=" + precio + '}';
+        return "TiposLibros{" + "titulo=" + titulo + ", "+ tipoautor + ", genero=" + genero + ", precio=" + precio + '}';
     }
 
-    
-    
-    //METODOS
-    public boolean agregarLibros (TiposLibros tiposlibros){
-        
-        
-        return true;
-    }
-   
-    public void mostrarLibros (){
-       
-            
-        
-        
-    }
-    
 }
